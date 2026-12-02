@@ -45,6 +45,7 @@
     "alwaysShowTabs": true,
     "autoHideWindow": false,
     "centerOnLaunch": true,
+    "compatibility.enableUnfocusedAcrylic": true,
     "copyFormatting": "none",
     "copyOnSelect": false,
     "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
@@ -130,7 +131,7 @@
                 "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
                 "hidden": false,
                 "name": "PowerShell Core",
-                "opacity": 85,
+                "opacity": 100,
                 "source": "Windows.Terminal.PowershellCore",
                 "tabTitle": "PowerShell Core",
                 "useAcrylic": true
@@ -167,11 +168,15 @@
             {
                 "colorScheme": "Ubuntu",
                 "cursorColor": "#F17B19",
-                "guid": "{4437e2ce-e870-52dd-8510-823d482a10f9}",
+                "font":
+                {
+                    "face": "Ubuntu Sans Mono"
+                },
+                "guid": "{0a37a095-fcaa-5246-b47e-891acc0fd8ca}",
                 "hidden": false,
                 "intenseTextStyle": "all",
                 "name": "Ubuntu",
-                "opacity": 85,
+                "opacity": 100,
                 "selectionBackground": "#D5D5D5",
                 "source": "Microsoft.WSL",
                 "useAcrylic": true
@@ -187,17 +192,17 @@
                 "hidden": false,
                 "intenseTextStyle": "all",
                 "name": "openSUSE-Tumbleweed",
-                "opacity": 85,
+                "opacity": 100,
                 "source": "Microsoft.WSL",
                 "useAcrylic": true
             },
             {
-                "colorScheme": "Dimidium",
+                "colorScheme": "ayu",
+                "cursorShape": "filledBox",
                 "guid": "{731ab210-41aa-5196-886c-f59bbfe3e7a9}",
                 "hidden": false,
                 "intenseTextStyle": "all",
                 "name": "NixOS",
-                "opacity": 90,
                 "source": "Microsoft.WSL"
             }
         ]
@@ -205,27 +210,27 @@
     "schemes":
     [
         {
-            "background": "#1A1B2C",
-            "black": "#414868",
-            "blue": "#7AA2F7",
-            "brightBlack": "#414868",
-            "brightBlue": "#7AA2F7",
-            "brightCyan": "#7DCFFF",
-            "brightGreen": "#73DACA",
-            "brightPurple": "#BB9AF7",
-            "brightRed": "#F7768E",
-            "brightWhite": "#C0CAF5",
-            "brightYellow": "#E0AF68",
-            "cursorColor": "#F17B19",
-            "cyan": "#7DCFFF",
-            "foreground": "#A9B1DC",
-            "green": "#73DACA",
-            "name": "Tokyo Night",
-            "purple": "#BB9AF7",
-            "red": "#F7768E",
-            "selectionBackground": "#28344A",
-            "white": "#C0CAF5",
-            "yellow": "#E0AF68"
+            "background": "#0B0E14",
+            "black": "#1E232B",
+            "blue": "#3B6CC0",
+            "brightBlack": "#686868",
+            "brightBlue": "#59C2FF",
+            "brightCyan": "#56D4DD",
+            "brightGreen": "#60EEAE",
+            "brightPurple": "#9B74C0",
+            "brightRed": "#F3549E",
+            "brightWhite": "#EEEEEE",
+            "brightYellow": "#F9AF4F",
+            "cursorColor": "#BFBDB6",
+            "cyan": "#00AEBB",
+            "foreground": "#BFBDB6",
+            "green": "#18D083",
+            "name": "ayu",
+            "purple": "#853978",
+            "red": "#E63671",
+            "selectionBackground": "#1B3A5B",
+            "white": "#C7C7C7",
+            "yellow": "#FF8F40"
         },
         {
             "background": "#192330",
@@ -272,6 +277,29 @@
             "selectionBackground": "#284F52",
             "white": "#EBEBEB",
             "yellow": "#E4CC60"
+        },
+        {
+            "background": "#1A1B2C",
+            "black": "#414868",
+            "blue": "#7AA2F7",
+            "brightBlack": "#414868",
+            "brightBlue": "#7AA2F7",
+            "brightCyan": "#7DCFFF",
+            "brightGreen": "#73DACA",
+            "brightPurple": "#BB9AF7",
+            "brightRed": "#F7768E",
+            "brightWhite": "#C0CAF5",
+            "brightYellow": "#E0AF68",
+            "cursorColor": "#F17B19",
+            "cyan": "#7DCFFF",
+            "foreground": "#A9B1DC",
+            "green": "#73DACA",
+            "name": "tokyo night",
+            "purple": "#BB9AF7",
+            "red": "#F7768E",
+            "selectionBackground": "#28344A",
+            "white": "#C0CAF5",
+            "yellow": "#E0AF68"
         }
     ],
     "searchWebDefaultQueryUrl": "https://www.qwant.com/?q=%22%s%22",
@@ -280,8 +308,8 @@
     "showTabsInTitlebar": true,
     "showTerminalTitleInTitlebar": true,
     "snapToGridOnResize": true,
-    "startupActions": "",
-    "tabSwitcherMode": false,
+    "startupActions": null,
+    "tabSwitcherMode": "disabled",
     "tabWidthMode": "equal",
     "theme": "winterm-btw",
     "themes":
@@ -320,8 +348,8 @@
             },
             "tabRow":
             {
-                "background": "#080808ff",
-                "unfocusedBackground": "#333333ff"
+                "background": "#080808FF",
+                "unfocusedBackground": "#333333FF"
             },
             "window":
             {
@@ -335,9 +363,8 @@
     ],
     "trimBlockSelection": false,
     "useAcrylicInTabRow": false,
-    "compatibility.enableUnfocusedAcrylic": true,
     "warning.confirmCloseAllTabs": true,
     "warning.largePaste": true,
-    "warning.multiLinePaste": true,
+    "warning.multiLinePaste": "automatic",
     "windowingBehavior": "useExisting"
 }
